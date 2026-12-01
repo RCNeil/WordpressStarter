@@ -33,3 +33,9 @@ i.mce-ico.mce-i-wp_more {
 .blocks-widgets-container .editor-styles-wrapper {
 	max-width:100%;
 }
+
+.components-placeholder__label svg {
+	width: 32px;
+	height: auto;
+	margin-right: 8px;
+}
