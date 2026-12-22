@@ -34,12 +34,11 @@ function squatch_header_scripts() {
         wp_register_script('modernizr', get_template_directory_uri() . '/js/lib/modernizr-2.7.1.min.js', array(), '2.7.1'); // Modernizr
         wp_enqueue_script('modernizr');
 		
-		//wp_enqueue_script( 'detect-swipe', get_stylesheet_directory_uri() . '/js/lib/jquery.detect_swipe.min.js', array( 'jquery' ), '1', true );
-		
+		//wp_enqueue_script( 'detect-swipe', get_stylesheet_directory_uri() . '/js/lib/jquery.detect_swipe.min.js', array( 'jquery' ), '1', true );		
 		//wp_enqueue_script( 'fancybox', get_stylesheet_directory_uri() . '/js/lib/jquery.fancybox.min.js', array( 'jquery' ), '1', true );
-
 		//wp_enqueue_script('slick', get_template_directory_uri() . '/js/lib/slick.min.js', array('jquery'), '1', true); 
-		wp_enqueue_script( 'inview', get_stylesheet_directory_uri() . '/js/lib/jquery.inview.min.js', array( 'jquery' ), '1', true );
+		//wp_enqueue_script( 'inview', get_stylesheet_directory_uri() . '/js/lib/jquery.inview.min.js', array( 'jquery' ), '1', true );
+		//wp_enqueue_script('swiper', get_template_directory_uri() . '/js/lib/swiper-bundle.min.js', ['jquery'], '14.5.0', true);
 
         wp_register_script('squatch-scripts', get_template_directory_uri() . '/js/scripts.js', array('jquery'), '1.001'); 
         wp_enqueue_script('squatch-scripts'); 
@@ -49,11 +48,11 @@ function squatch_header_scripts() {
 function squatch_styles() {
     wp_register_style('normalize', get_template_directory_uri() . '/normalize.min.css', array(), '1.0', 'all');
     wp_enqueue_style('normalize');	
-	//wp_enqueue_style( 'fancybox', get_stylesheet_directory_uri() . '/js/lib/jquery.fancybox.min.css' );
 	
-	//wp_enqueue_style( 'slick', get_template_directory_uri() . '/js/lib/slick.css' );
-	
-	wp_enqueue_style( 'font-awesome', 'https://use.fontawesome.com/releases/v5.10.0/css/all.css' );
+	//wp_enqueue_style( 'fancybox', get_stylesheet_directory_uri() . '/js/lib/jquery.fancybox.min.css' );	
+	//wp_enqueue_style( 'slick', get_template_directory_uri() . '/js/lib/slick.css' );	
+	//wp_enqueue_style( 'font-awesome', 'https://use.fontawesome.com/releases/v5.10.0/css/all.css' );
+	//wp_enqueue_style('swiper', get_template_directory_uri() . '/js/lib/swiper-bundle.min.css', [], '14.5.0');
 
     wp_register_style('squatch-styles', get_template_directory_uri() . '/style.css', array(), '1.001', 'all');
     wp_enqueue_style('squatch-styles');
